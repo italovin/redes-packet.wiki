@@ -6,7 +6,7 @@ por tecnologia para organizar e montar toda a rede!
 O proprietário disse em uma conversa com você que são 25 computadores. E ele pergunta a
 você o que é preciso para que ele possa montar toda a rede e também confirmou que quer
 todo o desenho (layout) de como vai ficar toda a estrutura e ele também quer uma rede
-rápida para transferir muitos arquivos.</p>
+rápida para transferir muitos arquivos.
 Notas importantes que devem ser tomadas:
 Quais os equipamentos necessários?
 Qual o tipo de cabo que deve ser usado para este tipo de rede?
@@ -26,7 +26,7 @@ resultados (Resposta ou Tempo Esgotado).
 
 d) Entre em modo simulação, realize os testes de Ping entre todos os
 
-computadores e descrever os resultados.
+computadores e descrever os resultados.</p>
 
 ## Configuração
 
