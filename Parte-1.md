@@ -20,13 +20,9 @@ a) A rede deverá ter endereços LAN das três classes: Rede 1 – 10 computador
 Classe A; Rede 2 – 10 computadores, Classe B; Rede 3 – 5 computadores, Classe C.
 
 b) Interligar cada rede com 2 HUB's e 3 Switch's;
-c) Realizar os testes de Ping entre todos os computadores e descrever os
+c) Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado).
 
-resultados (Resposta ou Tempo Esgotado).
-
-d) Entre em modo simulação, realize os testes de Ping entre todos os
-
-computadores e descrever os resultados.</p>
+d) Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.</p>
 
 ## Configuração
 
