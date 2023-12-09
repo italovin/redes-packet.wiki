@@ -43,3 +43,5 @@ Já para o roteador do ISP, temos que mapear as redes do prédio 1 e 2 conforme 
 ![Screenshot_20231209_164519](https://github.com/italovin/redes-packet/assets/141502370/90bf5d3c-bba6-43f0-a54a-782fdb2a910a)
 
 </p>
+
+## Testes de Ping
