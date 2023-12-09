@@ -1,0 +1,40 @@
+## Apresentação
+
+Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam
+conectados em rede com internet. Diante de problema, contratou você que é o responsável
+por tecnologia para organizar e montar toda a rede!
+O proprietário disse em uma conversa com você que são 25 computadores. E ele pergunta a
+você o que é preciso para que ele possa montar toda a rede e também confirmou que quer
+todo o desenho (layout) de como vai ficar toda a estrutura e ele também quer uma rede
+rápida para transferir muitos arquivos.
+Notas importantes que devem ser tomadas:
+Quais os equipamentos necessários?
+Qual o tipo de cabo que deve ser usado para este tipo de rede?
+Qual sistema operacional as máquinas utilizarão?
+Qual a configuração de rede que cada máquina deve possuir?
+
+Tome nota:
+
+a) A rede deverá ter endereços LAN das três classes: Rede 1 – 10 computadores,
+
+Classe A; Rede 2 – 10 computadores, Classe B; Rede 3 – 5 computadores, Classe C.
+
+b) Interligar cada rede com 2 HUB's e 3 Switch's;
+c) Realizar os testes de Ping entre todos os computadores e descrever os
+
+resultados (Resposta ou Tempo Esgotado).
+
+d) Entre em modo simulação, realize os testes de Ping entre todos os
+
+computadores e descrever os resultados.
+
+## Configuração
+
+<p align="justify">Realizei a configuração de rede do prédio com o seguinte layout: As redes 1 e 2 de classe A e B, respectivamente, usarão 1 switch que se conecta a 1 hub, que por sua vez se conecta a 4 computadores, e a outros 6 computadores diretamente. A rede de classe C usará um switch para ligar-se a 5 computadores. Por fim, um roteador central liga essas três redes por meio da utilização do endereço 10.0.0.1 e máscara 255.0.0.0, para a interface que se conecta a rede classe A, do endereço 172.16.0.1 e máscara 255.255.0.0, para a interface que se conecta a classe B, e o endereço 192.168.0.1 e máscara 255.255.255.0, para interface que se conecta a classe C.</p>
+
+![Screenshot_20231209_160206](https://github.com/italovin/redes-packet/assets/141502370/9492360b-7402-404f-b6dc-a1063d28558f)
+
+E essa é uma imagem de um ping entre dois computadores da rede classe A:
+
+![Screenshot_20231205_202851](https://github.com/italovin/redes-packet/assets/141502370/d1da4ae5-463d-4621-aa2f-8545cf7a3b1d)
+
