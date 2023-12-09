@@ -1038,3 +1038,8 @@ Ping statistics for 192.168.0.2:
 Approximate round trip times in milli-seconds:
     Minimum = 24ms, Maximum = 31ms, Average = 27ms
 
+## Simulação
+
+Realizando uma pequena simulação de pacotes pelo Packet Tracer.
+
+[Screencast_20231209_165824.webm](https://github.com/italovin/redes-packet/assets/141502370/e829adf2-f9de-4878-a268-74918c6ec44f)
