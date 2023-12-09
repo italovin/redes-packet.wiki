@@ -27,4 +27,19 @@ e) Entre em modo simulação, realize os testes de Ping entre todos os novos com
 
 ![Screenshot_20231209_163013](https://github.com/italovin/redes-packet/assets/141502370/dcb9d72c-a22b-4963-b197-4fe8950fe02c)
 
-<p align="justify">Entrando em detalhes ao prédio 2, destacamos três redes, uma de classe A e duas de classe B. A rede 1 de classe A tem um servidor de endereço 11.0.0.2 com serviço de DHCP, para endereçar automaticamente endereços a partir de 11.0.0.3, e uma junção de 15 computadores ligados por um switch. As duas outras redes de classe B, 172.17.0.0 e 172.18.0.0, são redes conectadas por pontos de acesso (access point) ligados ao roteador central do prédio 2. A primeira rede wireless tem SSID "RedeWifi" e senha "passwordwifi" e a segunda SSID "RedeWifi2" e senha "passwordwifi2".</p>
+<p align="justify">Entrando em detalhes ao prédio 2, destacamos três redes, uma de classe A e duas de classe B. A rede 1 de classe A tem um servidor de endereço 11.0.0.2 com serviço de DHCP, para endereçar automaticamente endereços a partir de 11.0.0.3, e uma junção de 15 computadores ligados por um switch. As duas outras redes de classe B, 172.17.0.0 e 172.18.0.0, são redes conectadas por pontos de acesso (access point) ligados ao roteador central do prédio 2. A primeira rede wireless tem SSID "RedeWifi" e senha "passwordwifi" e a segunda SSID "RedeWifi2" e senha "passwordwifi2", com a primeira ligada por 3 laptops e a segunda por 2.
+Para a comunicação entre os dois prédios é preciso configurar as rotas estáticas dos roteadores dos dois prédios e do roteador do ISP. Dessa forma:
+
+Para o roteador do prédio 1, mapeamos as redes do prédio 2 e a outra sub-rede do roteador ISP pela interface imediata que se a conecta a esse roteador, que é a 200.0.101.1.
+
+![Screenshot_20231209_164404](https://github.com/italovin/redes-packet/assets/141502370/a433fcb5-6314-4622-b5e9-dbf8c399ea65)
+
+Para o roteador do prédio 2, mapeamos as redes do prédio 1 e a outra sub-rede roteador ISP pela interface imediata que se conecta a esse roteador, que é a 200.0.102.1.
+
+![Screenshot_20231209_164434](https://github.com/italovin/redes-packet/assets/141502370/de5d80b9-caa4-411a-9621-e8d96d684f20)
+
+Já para o roteador do ISP, temos que mapear as redes do prédio 1 e 2 conforme as interfaces imediatas dos roteadores dos prédios, 200.0.101.2 e 200.0.102.2 respectivamente
+
+![Screenshot_20231209_164519](https://github.com/italovin/redes-packet/assets/141502370/90bf5d3c-bba6-43f0-a54a-782fdb2a910a)
+
+</p>
