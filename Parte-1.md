@@ -1,12 +1,12 @@
 ## Apresentação
 
-Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam
+<p align="justify">Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam
 conectados em rede com internet. Diante de problema, contratou você que é o responsável
 por tecnologia para organizar e montar toda a rede!
 O proprietário disse em uma conversa com você que são 25 computadores. E ele pergunta a
 você o que é preciso para que ele possa montar toda a rede e também confirmou que quer
 todo o desenho (layout) de como vai ficar toda a estrutura e ele também quer uma rede
-rápida para transferir muitos arquivos.
+rápida para transferir muitos arquivos.</p>
 Notas importantes que devem ser tomadas:
 Quais os equipamentos necessários?
 Qual o tipo de cabo que deve ser usado para este tipo de rede?
