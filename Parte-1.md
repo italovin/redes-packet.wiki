@@ -457,3 +457,9 @@ Ping statistics for 172.16.0.2:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
     Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+## Simulação
+
+É realizada também uma simulação de tráfego de pacotes nas redes, que é feito no próprio Packet Tracer com a ferramenta de simulação.
+
+[Screencast_20231209_161932.webm](https://github.com/italovin/redes-packet/assets/141502370/2deef66c-f059-48a8-8977-75d2edbefd19)
