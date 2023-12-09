@@ -45,3 +45,6 @@ Já para o roteador do ISP, temos que mapear as redes do prédio 1 e 2 conforme 
 </p>
 
 ## Testes de Ping
+
+Além dos testes entre a mesma rede de computadores e outras redes do mesmo prédio, precisamos realizar o teste de ping entre as redes do outro prédio, ou seja, do prédio 1 para o 2 e vice-versa.
+
